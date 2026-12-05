@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/brand/trtt-voyage-backup.svg" alt="TRTT Voyage DR-DK backup and recovery identity" width="100%" />
+
 <h1>🦅🔥 TRTT VOYAGE 🔥🦅</h1>
 
 <p><strong>RISE FROM ASHES | Founder</strong></p>
