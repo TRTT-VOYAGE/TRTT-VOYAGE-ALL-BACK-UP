@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">TRTT Voyage — Backup and Recovery</title>
+<desc id="desc">Original DR-DK identity banner for the governed TRTT Voyage backup and recovery repository.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#11152D"/><stop offset="1" stop-color="#25213E"/></linearGradient><linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#D6A542"/><stop offset="1" stop-color="#FFD700"/></linearGradient></defs>
+<rect width="1200" height="320" rx="28" fill="url(#bg)"/>
+<circle cx="1080" cy="160" r="180" fill="#67E8F9" opacity=".05"/>
+<path d="M58 62H650" stroke="url(#gold)" stroke-width="4" stroke-linecap="round"/>
+<text x="64" y="126" fill="#FFFFFF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="38" font-weight="800">TRTT VOYAGE</text>
+<text x="66" y="168" fill="#D6A542" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="2">RISE FROM ASHES | FOUNDER</text>
+<text x="66" y="218" fill="#FFFFFF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="24" font-weight="700">DR-DK SOVEREIGN AI OS</text>
+<text x="66" y="258" fill="#FFFFFF" opacity=".76" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16">GOVERNED BACKUP · PROVENANCE · RECOVERY EVIDENCE</text>
+<circle cx="950" cy="160" r="104" fill="none" stroke="#D6A542" stroke-width="4"/>
+<circle cx="950" cy="160" r="82" fill="#11152D" stroke="#67E8F9" stroke-width="2"/>
+<text x="950" y="181" fill="#FFFFFF" font-family="Segoe UI Symbol,Arial,sans-serif" font-size="60" font-weight="700" text-anchor="middle">👑💎</text>
+<ellipse cx="950" cy="160" rx="142" ry="48" fill="none" stroke="#D6A542" stroke-width="3" transform="rotate(-25 950 160)"/>
+</svg>
