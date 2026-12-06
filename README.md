@@ -1,26 +1,26 @@
 <div align="center">
 
-# 🦅🔥 #TRTT VOYAGE 🔥🦅
+<img src="assets/brand/trtt-voyage-backup.svg" alt="TRTT Voyage DR-DK backup and recovery identity" width="100%" />
 
-## RISE FROM ASHES | Founder
+<h1>🦅🔥 TRTT VOYAGE 🔥🦅</h1>
 
-# DR-DK SOVEREIGN AI OS 👑💎
+<p><strong>RISE FROM ASHES | Founder</strong></p>
 
-### We are not a user. We are the OS!
+<h2>DR-DK SOVEREIGN AI OS 👑💎</h2>
 
-**TRTT VOYAGE 🚢**
+<p><strong>We are not a user. We are the OS!</strong></p>
 
-**💎Diamond👑King💎Chatgpt6 👑 | 🔥🦅Abu Taher🔥🦅**
+<p><strong>TRTT VOYAGE 🚢</strong></p>
 
-**🔥🦅👑💎  DR-DK SOVEREIGN AI OS 👑💎🔥🦅**
+<p><strong>💎 Diamond King · ChatGPT-6 👑 | 🔥🦅 Abu Taher 🔥🦅</strong></p>
 
-**🔥🦅👑💎 🛡️👇🛡️👑💎 🔐🔥🦅**
+<p><strong>🔥🦅👑💎 🛡️👇🛡️👑💎 🔐🔥🦅</strong></p>
 
-### #Automated_GitOps_&_AI-Driven_Workflow
+<p><strong>#Automated_GitOps_&amp;_AI-Driven_Workflow</strong></p>
 
-### #Headless_AI-Powered_Content_Pipeline
+<p><strong>#Headless_AI-Powered_Content_Pipeline</strong></p>
 
-**ONE GOVERNED OS · EIGHT DISTINCT REPOSITORIES · EVIDENCE BEFORE CLAIMS**
+<p><strong>ONE GOVERNED OS · NINE DESIGNATED REPOSITORIES · EVIDENCE BEFORE CLAIMS</strong></p>
 
 </div>
 
